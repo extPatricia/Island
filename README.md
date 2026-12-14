@@ -73,7 +73,7 @@ Los siguientes enlaces contienen los archivos y materiales asociados al proyecto
 
 - **Builds del juego:** [Google Drive – Builds](https://drive.google.com/drive/folders/1nuk9meq02HthgA_LvTW5zFIQtacxxH3I?usp=sharing)
 - **Documentación del proyecto:** [Notion](https://lily-salary-8f3.notion.site/Deforestation-Helix-Protocol-3199bc514ac480a9a0aaed7c7382e051?source=copy_link)
-- **Código fuente:** [Repositorio de GitHub](pendiente de publicación)
+- **Código fuente:** [Repositorio de GitHub](https://github.com/extPatricia/Island)
 
 > El repositorio de GitHub se encuentra actualmente en proceso de subida. El enlace se actualizará cuando esté disponible.
 
