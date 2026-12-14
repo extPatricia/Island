@@ -31,7 +31,6 @@ namespace Deforestation.Audio
 		[SerializeField] private AudioSource _rain;
 		[SerializeField] private AudioSource _puzzleGears;
 		[SerializeField] private AudioSource _correctGear;
-		[SerializeField] private AudioSource _siren;
 		[SerializeField] private AudioSource _laser;
 
 		[Header("Music")]
@@ -238,11 +237,6 @@ namespace Deforestation.Audio
 		internal void PlayCorrectSound()
 		{
 			_correctGear.Play();
-		}
-
-		internal void PlaySiren()
-		{
-			_siren.Play();
 		}
 
 		internal void LaserSound()
