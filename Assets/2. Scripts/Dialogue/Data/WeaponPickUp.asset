@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: WeaponPickUp
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 8e3fd43687f554b4c8a0126adcbd77d6, type: 3}
+  dialogueLines:
+  - lineText: Weapon acquired. Initializing the HX-07 laser system.
+    startTime: 0
+    endTime: 3
+  - lineText: Hold the left mouse button to fire.
+    startTime: 4
+    endTime: 6
+  - lineText: The weapon consumes blue crystals as energy. Keep an eye on your reserves.
+    startTime: 7
+    endTime: 11
+  - lineText: Some targets require specific weapon upgrades.
+    startTime: 12
+    endTime: 14
+  - lineText: Press U to access the upgrade panel and improve your weapon's performance.
+    startTime: 15
+    endTime: 19

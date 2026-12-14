@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: SpecimenLog2
+  m_EditorClassIdentifier: 
+  noteTitle: SPECIMEN TEST-S09
+  noteText: 'Observation period: 6 hours
+
+
+    The specimen displayed repeated responses
+    to sounds originating outside the containment area.
+
+
+    No corresponding animal
+    calls were detected by the facility''s monitoring equipment.
+
+
+    At 02:14,
+    the specimen stopped moving and faced the eastern wall.
+
+
+    It remained in
+    this position for eleven minutes.
+
+
+    No stimulus was identified.
+
+
+    Additional
+    observation:
+
+    The specimen''s genetic profile does not match any registered
+    sample in the facility database.
+
+    The original acquisition record is missing.
+
+
+    Recommendation:
+    Suspend night observation until the discrepancy is investigated.
+
+
+    Management
+    response: REJECTED.
+
+
+    Handwritten note:
+
+    It wasn''t reacting to a sound.
+    It was waiting for something to answer.
+
+
+    - Dr. Jamie'
+  font: {fileID: 11400000, guid: 2788003b05d580b4184502f29e7d582d, type: 2}

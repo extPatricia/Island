@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: RadioEvacuation
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 5be22bae652b78442b32fe9681dca614, type: 3}
+  dialogueLines:
+  - lineText: 'Unknown: This is the final evacuation group. We''re approaching the
+      extraction point now.'
+    startTime: 0
+    endTime: 6
+  - lineText: 'Unknown: We''re almost there!'
+    startTime: 7
+    endTime: 8
+  - lineText: 'Unknown: Where is the transport? They said it would be here.'
+    startTime: 9
+    endTime: 12
+  - lineText: 'Unknown: Control, do you copy? We have movement in the tree line...'
+    startTime: 13
+    endTime: 16
+  - lineText: 'Unknown: Did you hear that?'
+    startTime: 17
+    endTime: 18
+  - lineText: 'Unknown: That''s not one of ours! Everyone, get back-'
+    startTime: 19
+    endTime: 23

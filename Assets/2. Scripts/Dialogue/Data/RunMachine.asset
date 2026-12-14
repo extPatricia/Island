@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: RunMachine
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: ce42768aecbecae489634ca051e4a708, type: 3}
+  dialogueLines:
+  - lineText: 'HX-07: Initializing...'
+    startTime: 0
+    endTime: 1
+  - lineText: 'HX-07: Last activity log: 47 days ago.'
+    startTime: 2
+    endTime: 4
+  - lineText: 'HX-07: No new commands have been received since.'
+    startTime: 5
+    endTime: 7
+  - lineText: 'HX-07: Would you like to initiate assistance protocol?'
+    startTime: 8
+    endTime: 10
+  - lineText: Forty-seven days... That's a long time to leave a machine running by
+      itself!
+    startTime: 11
+    endTime: 15
+  - lineText: 'HX-07: Environmental scan complete. Available resources detected in
+      the surrounding area. '
+    startTime: 16
+    endTime: 21
+  - lineText: 'HX-07: Collected materials may be used to repair equipment and improve
+      operational capabilities. '
+    startTime: 22
+    endTime: 26
+  - lineText: 'HX-07: Warning: unidentified biological traces detected.'
+    startTime: 27
+    endTime: 31
+  - lineText: '"Biological traces...? What the hell happened here?'
+    startTime: 32
+    endTime: 36

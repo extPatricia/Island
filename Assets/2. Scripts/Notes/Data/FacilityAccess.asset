@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: FacilityAccess
+  m_EditorClassIdentifier: 
+  noteTitle: Warehouse Access
+  noteText: 'They''ve changed the access procedure for the warehouse again.
+
+
+    Apparently,
+    the old system wasn''t secure enough, so Security decided to introduce an additional
+    layer of protection.
+
+
+    I heard they''re using two separate keycards now.
+    One for the outer security lock and another for the warehouse itself.
+
+
+    Not
+    sure who thought this was necessary, but I suppose we have to follow the new
+    procedure.
+
+
+    IMPORTANT:
+
+
+    Both keycards must be presented in sequence.
+
+    Attempting
+    to bypass either security lock will trigger an access denial and be logged by
+    the security system.
+
+
+    All personnel are responsible for keeping their assigned
+    credentials secure.
+
+    Lost or missing keycards must be reported to Security
+    immediately. Unauthorized access to the warehouse is strictly prohibited.'
+  font: {fileID: 11400000, guid: 8456e984a97d07d4587c16c14dcea3e9, type: 2}

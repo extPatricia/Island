@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: FoundWeapon
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 7aca185eba0aa8c4992956784e10f71b, type: 3}
+  dialogueLines:
+  - lineText: So this is it... The weapon they said could help me. Let's hope it
+      still works
+    startTime: 0
+    endTime: 5

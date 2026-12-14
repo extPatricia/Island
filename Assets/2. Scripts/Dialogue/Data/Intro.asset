@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: Intro
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: b0429e6258d91fc40a09fb5175422053, type: 3}
+  dialogueLines:
+  - lineText: 'Central: Operator, do you read me?'
+    startTime: 0
+    endTime: 1
+  - lineText: 'Central: If you''re hearing this message, it means you''ve landed
+      successfully.'
+    startTime: 3
+    endTime: 6
+  - lineText: 'Central: Welcome to Island H-27...'
+    startTime: 8
+    endTime: 10
+  - lineText: 'Central: Our last expedition lost contact several weeks ago...'
+    startTime: 11
+    endTime: 14
+  - lineText: 'Central: Your mission is to recover the research data and request
+      extraction.'
+    startTime: 15
+    endTime: 17
+  - lineText: "Central: You will find an experimental laser weapon somewhere on the
+      island.\r"
+    startTime: 18
+    endTime: 22
+  - lineText: 'Central: It will be essential to completing your mission.'
+    startTime: 23
+    endTime: 25
+  - lineText: 'Central: Good luck, operator.'
+    startTime: 26
+    endTime: 27

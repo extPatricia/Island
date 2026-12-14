@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: BridgeWater
+  m_EditorClassIdentifier: 
+  noteTitle: RIVER INCIDENT
+  noteText: 'A section of the chemical waste containers was damaged during transport
+    near the river. Some of their contents spilled into the water and spread downstream.
+
+
+    Since
+    the incident, the water has shown visible signs of contamination.
+
+
+    The damaged
+    bridge has made it difficult to reach the affected section of the river and inspect
+    the spill. Until it is repaired, access to the other side remains restricted.
+
+
+    The
+    bridge must be restored as soon as possible. We need to reach the contaminated
+    area and assess the damage before things get any worse.'
+  font: {fileID: 11400000, guid: 2788003b05d580b4184502f29e7d582d, type: 2}

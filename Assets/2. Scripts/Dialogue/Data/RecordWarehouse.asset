@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: RecordWarehouse
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: b5936c9b15a4cc44c970e7d0722f426d, type: 3}
+  dialogueLines:
+  - lineText: 'Unkown: ...this is Station 3. If anyone can hear this, respond on
+      this frequency.'
+    startTime: 0
+    endTime: 5
+  - lineText: 'Unkown: We''ve lost contact with the main laboratory. Communications
+      went down shortly after the evacuation order.'
+    startTime: 6
+    endTime: 11
+  - lineText: 'Unkown: The last transmission we received mentioned a containment
+      failure... but we never got any details.'
+    startTime: 12
+    endTime: 18
+  - lineText: 'Unkown: All personnel were instructed to leave the island immediately.'
+    startTime: 19
+    endTime: 22
+  - lineText: 'Unkown: ...but some of them never made it to the extraction point.'
+    startTime: 23
+    endTime: 26
+  - lineText: 'Unkown: There are reports of animal activity around the old facilities.'
+    startTime: 27
+    endTime: 30
+  - lineText: 'Unkown: At first, we assumed they were escaped specimens.'
+    startTime: 31
+    endTime: 34
+  - lineText: 'Unkown: But the reports don''t make sense.'
+    startTime: 35
+    endTime: 36
+  - lineText: 'Unkown: Some of these creatures shouldn''t even be here.'
+    startTime: 37
+    endTime: 40
+  - lineText: 'Unkown: If you''re listening to this, do not attempt to access the
+      research wing.'
+    startTime: 41
+    endTime: 45
+  - lineText: 'Unkown: The files stored there were never meant to leave the island.'
+    startTime: 46
+    endTime: 50
+  - lineText: 'Unkown: Whatever happened here... someone made sure there would be
+      no record of it.'
+    startTime: 51
+    endTime: 56
+  - lineText: 'Unkown: ...End of transmission.'
+    startTime: 57
+    endTime: 59

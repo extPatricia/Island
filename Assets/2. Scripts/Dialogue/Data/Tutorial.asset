@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: Tutorial
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 288eb2d922d2e054b8eff4ae2670f385, type: 3}
+  dialogueLines:
+  - lineText: 'System: Before you begin, I''ll walk you through the basic controls.'
+    startTime: 0
+    endTime: 3
+  - lineText: "System: Move around and explore the island using WASD and press SPACE
+      to jump.\t"
+    startTime: 4
+    endTime: 11
+  - lineText: 'System: Use the mouse to look around and discover the secrets hidden
+      on the island.'
+    startTime: 12
+    endTime: 16
+  - lineText: 'System: Also, during your mission, you will find objects and elements
+      you can interact with.'
+    startTime: 18
+    endTime: 22
+  - lineText: 'System: Ready to begin? '
+    startTime: 23
+    endTime: 24

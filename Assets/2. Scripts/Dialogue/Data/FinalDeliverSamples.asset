@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: FinalDeliverSamples
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 51d35f51310721c4482840a4fd57619d, type: 3}
+  dialogueLines:
+  - lineText: 'Central: Operator, confirm the status of the research samples.'
+    startTime: 0
+    endTime: 3
+  - lineText: I have them. All samples are accounted for.
+    startTime: 4
+    endTime: 6
+  - lineText: 'Central: Understood. Hand them over to the extraction team.'
+    startTime: 7
+    endTime: 10
+  - lineText: Copy that. The samples are being transferred now.
+    startTime: 11
+    endTime: 13
+  - lineText: "Central: Transfer confirmed. You have completed your mission, operator.\r"
+    startTime: 14
+    endTime: 19
+  - lineText: "Central: Welcome back.\r"
+    startTime: 20
+    endTime: 21

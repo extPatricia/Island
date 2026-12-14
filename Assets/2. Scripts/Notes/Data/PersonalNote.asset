@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: PersonalNote
+  m_EditorClassIdentifier: 
+  noteTitle: 
+  noteText: 'I don''t know if this letter will ever reach you.
+
+
+    They keep telling
+    us everything is under control, but nobody will explain what happened in the
+    western wing.
+
+
+    Yesterday, someone asked about the animals. Today, his name
+    has disappeared from the staff roster.
+
+
+    I''m leaving with the next transport.
+    I don''t care what the research team says. Something is wrong here. Don''t trust
+    anyone.
+
+
+    - Laura'
+  font: {fileID: 11400000, guid: 2a52eda53d43a034e9278c893a7c4643, type: 2}

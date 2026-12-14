@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: RobotDemolitionUpgrade
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: c5630222e33dcdc42bbf73f7b9b4cba3, type: 3}
+  dialogueLines:
+  - lineText: 'HX-07: Upgrade installed.'
+    startTime: 0
+    endTime: 1
+  - lineText: 'HX-07: Demolition capacity increased.'
+    startTime: 3
+    endTime: 5

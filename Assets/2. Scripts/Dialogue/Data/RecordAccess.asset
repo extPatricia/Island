@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93ad78b870a9ee944ba5fd17d6a59f28, type: 3}
+  m_Name: RecordAccess
+  m_EditorClassIdentifier: 
+  dialogueAudio: {fileID: 8300000, guid: 8ed2e4e4233441448bea6e14fc698130, type: 3}
+  dialogueLines:
+  - lineText: 'Unknown: This is Station 3. I found the western access log.'
+    startTime: 0
+    endTime: 3
+  - lineText: 'Unknown: The door was opened using an administrator''s credentials.'
+    startTime: 4
+    endTime: 6
+  - lineText: 'Unknown: The official report says no one entered the wing that night..'
+    startTime: 7
+    endTime: 9
+  - lineText: 'Unknown: But the system says otherwise.'
+    startTime: 10
+    endTime: 12
+  - lineText: 'Unknown: There''s another problem. The access request was received
+      before the operator submitted it.'
+    startTime: 13
+    endTime: 18
+  - lineText: 'Unknown: I checked the timestamps three times.'
+    startTime: 19
+    endTime: 21
+  - lineText: 'Unknown: Something is wrong with the system.'
+    startTime: 22
+    endTime: 23
+  - lineText: 'Unknown: Or someone has learned how to make it lie.'
+    startTime: 24
+    endTime: 27

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: StorageInventory
+  m_EditorClassIdentifier: 
+  noteTitle: Storage Inventory
+  noteText: 'Medical supplies: 12 crates
+
+    Batteries: 8 units
+
+    Ammunition:
+    6 cases
+
+    Containment locks: 4 units
+
+
+    Discrepancy:
+
+    Two battery crates
+    missing.
+
+
+    No transport request was filed.
+
+
+    Inventory records have been
+    amended by order of Management.
+
+
+    - E. Walker'
+  font: {fileID: 11400000, guid: 8456e984a97d07d4587c16c14dcea3e9, type: 2}

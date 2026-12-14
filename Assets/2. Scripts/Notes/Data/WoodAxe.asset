@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6aa491af1cb149ac598a9a87f0da8, type: 3}
+  m_Name: WoodAxe
+  m_EditorClassIdentifier: 
+  noteTitle: TODAY'S TASKS
+  noteText: '- Clear the fallen branches near the eastern path.
+
+    - Cut a few
+    more logs for the storage shed.
+
+    - Leave the smaller trees untouched.
+
+    -
+    Stack the firewood beside the workshop.
+
+
+    The axe is getting a little dull.
+    I''ll sharpen it before the next shift. Should be enough wood to last us a few
+    weeks.
+
+
+    - J. Miller'
+  font: {fileID: 11400000, guid: 8456e984a97d07d4587c16c14dcea3e9, type: 2}
