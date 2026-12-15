@@ -19,8 +19,7 @@ namespace Deforestation
 	public class GameController : Singleton<GameController>
 	{
 		#region Properties
-		public UIGameController UIGameController => _uiGameController; 
-	//	public MachineController MachineController => _machineController;
+		public UIGameController UIGameController => _uiGameController;
 		public CharacterController CharacterController => _characterController;
 		public HealthSystem PlayerHealth => _playerHealth;
 		public Inventory Inventory => _inventory;
