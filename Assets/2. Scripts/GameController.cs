@@ -1,6 +1,5 @@
 using UnityEngine;
 using System;
-using Deforestation.Machine;
 using Deforestation.UI;
 using Deforestation.Recolectables;
 using Deforestation.Interacts;

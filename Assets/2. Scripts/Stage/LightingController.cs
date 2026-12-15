@@ -12,7 +12,7 @@ public class LightingController : MonoBehaviour
 
 	#region Fields
 	[Header("Lighting")]
-	[SerializeField] private Volume _postVolume;
+	[SerializeField] private Volume _postNightVolume;
 	[SerializeField] private Light _sun;
 	[SerializeField] private float _nightSunIntensity = 0.3f;
 	[SerializeField] private float _lightingDuration = 10f;
@@ -38,8 +38,8 @@ public class LightingController : MonoBehaviour
 	#region Unity Callbacks
 	private void Awake()
 	{
-		if (_postVolume != null)
-			_postVolume.weight = 0f;
+		if (_postNightVolume != null)
+			_postNightVolume.weight = 0f;
 
 		if (_rainParticleSystem != null)
 			_rainParticleSystem.Stop();
@@ -89,13 +89,13 @@ public class LightingController : MonoBehaviour
 			);
 		}
 
-		if (_postVolume != null)
+		if (_postNightVolume != null)
 		{
-			_postVolume.DOKill();
+			_postNightVolume.DOKill();
 
 			DOTween.To(
-				() => _postVolume.weight,
-				x => _postVolume.weight = x,
+				() => _postNightVolume.weight,
+				x => _postNightVolume.weight = x,
 				1f,
 				_lightingDuration
 			);
@@ -113,6 +113,21 @@ public class LightingController : MonoBehaviour
 		_insideWarehouse = inside;
 
 		StopRain();
+
+		if (_postNightVolume != null)
+		{
+			_postNightVolume.DOKill();
+
+			float targetWeight = inside ? 0f : 1f;
+
+			DOTween.To(
+				() => _postNightVolume.weight,
+				x => _postNightVolume.weight = x,
+				targetWeight,
+				2f
+			);
+		}
+
 
 		//if (inside)
 		//{

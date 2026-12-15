@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 1.7263587, g: 1.6238718, b: 1.5278001, a: 1}
+  m_IndirectSpecularColor: {r: 1.4797412, g: 1.3917701, b: 1.309637, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -35697,7 +35697,6 @@ MonoBehaviour:
   _rain: {fileID: 772559917}
   _puzzleGears: {fileID: 1175330517}
   _correctGear: {fileID: 1132486507}
-  _siren: {fileID: 954841044}
   _laser: {fileID: 891200134}
   _musicMachine: {fileID: 932908194}
   _musicPlayer: {fileID: 22306541}
@@ -73887,8 +73886,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _postVolume: {fileID: 1847214917}
+  _gameVolume: {fileID: 0}
   _sun: {fileID: 5839219670521690305}
-  _nightSunIntensity: 0.08
+  _nightSunIntensity: 0.3
   _lightingDuration: 10
   _rainParticleSystem: {fileID: 641609889}
   _rainDelay: 5
