@@ -71,7 +71,7 @@ La isla contiene diferentes zonas, instalaciones abandonadas, documentos y eleme
 
 Los siguientes enlaces contienen los archivos y materiales asociados al proyecto:
 
-- **Builds del juego:** [Itch.io - Builds](https://extpatricia.itch.io/deforestation))
+- **Builds del juego:** [Itch.io - Builds](https://extpatricia.itch.io/deforestation)
 - **Documentación del proyecto:** [Notion](https://lily-salary-8f3.notion.site/Deforestation-Helix-Protocol-3199bc514ac480a9a0aaed7c7382e051?source=copy_link)
 - **Código fuente:** [Repositorio de GitHub](https://github.com/extPatricia/Island)
 
