@@ -21,7 +21,6 @@ El objetivo será sobrevivir, investigar el origen de los acontecimientos y enco
 - **Combate:** utilización de un arma láser para enfrentarse a las criaturas.
 - **Sistema de mejoras:** desbloqueo de módulos para ampliar las funcionalidades del arma.
 - **Sistema de salud:** gestión de la vida del jugador y recuperación mediante recursos.
-- **Control de robot:** posibilidad de acceder a una cabina y controlar un robot industrial.
 - **Narrativa y exploración:** documentos, diálogos y laboratorios que permiten descubrir la historia de Helix Protocol.
 - **Interfaz de usuario:** HUD, inventario, indicadores de interacción y menús de pausa y configuración.
 
@@ -39,7 +38,6 @@ El objetivo será sobrevivir, investigar el origen de los acontecimientos y enco
 | Disparar láser | Botón izquierdo del ratón |
 | Abrir mejoras del arma | U |
 | Pausar el juego | P |
-| Salir del robot | ESC |
 
 ## ⚙️ Sistemas de juego
 
